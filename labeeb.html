@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Laern Js</title>
+</head>
+<body>
+    <script>
+        let users = ["Ahmed", "Mohamed", "Labeeb", "Ali", "Samy", "Laila"];
+        function searchUser (name){
+            for(let i = 0; i < users.length; i++){
+                if(users[i] === name){
+                    return `الاسم موجود في الترتيب ${i}`;
+                }
+                }
+                return'المستخدم غير مسجل';
+            }
+        searchUser('Samy');
+
+        let bankAccount = {
+    owner: "Labeeb",
+    balance: 1000,
+    transactions: [200, -50, 300, -100] // الأرقام الموجبة إيداع، والسالبة سحب
+};
+function getFinalBalance(){
+    let totle = bankAccount.balance;
+    for (let t of bankAccount.transactions){
+        totle += t;
+    }
+    console.log(totle);
+};
+function showWithdrawals(){
+    for(let p of bankAccount.transactions){
+        if(p < 0){
+            console.log(`عمليات السحب هيا ${p}`);
+        }
+    }
+}
+getFinalBalance();
+showWithdrawals();
+
+let arr = [5, 12, 8, 130, 44];
+let max = arr[0]
+function maxnum(){
+    for(let i = 0; i < arr.length; i++){
+        if(arr[i] > max){
+            max = arr[i];
+        }
+    }
+    console.log(max)
+
+}
+maxnum();
+    </script>
+</body>
+</html>

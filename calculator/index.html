@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>الحاسبة الذكية | Labeeb OS</title>
+    <link rel="stylesheet" href="./style.css">
+</head>
+<body>
+
+    <a href="../index.html" class="back-btn">&larr; العودة للمختبر</a>
+
+    <main class="calc-wrapper">
+        <div class="calculator">
+            <div class="output">
+                <div data-previous-operand class="previous-operand"></div>
+                <div data-current-operand class="current-operand">0</div>
+            </div>
+
+            <button data-all-clear class="span-two bg-red">AC</button>
+            <button data-delete class="bg-yellow">DEL</button>
+            <button data-operation class="bg-blue">÷</button>
+
+            <button data-number>1</button>
+            <button data-number>2</button>
+            <button data-number>3</button>
+            <button data-operation class="bg-blue">×</button>
+
+            <button data-number>4</button>
+            <button data-number>5</button>
+            <button data-number>6</button>
+            <button data-operation class="bg-blue">+</button>
+
+            <button data-number>7</button>
+            <button data-number>8</button>
+            <button data-number>9</button>
+            <button data-operation class="bg-blue">-</button>
+
+            <button data-number>.</button>
+            <button data-number>0</button>
+            <button data-equals class="span-two bg-green">=</button>
+        </div>
+    </main>
+
+    <script src="./script.js"></script>
+</body>
+</html>

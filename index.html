@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Labeeb | Software Engineer</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>لبيب <span>_</span></h1>
+            <p class="subtitle">Software Engineer & Web Developer</p>
+            <p class="description">هذا هو مختبري البرمجي. كل أداة هنا مبنية من الصفر، بملفات منفصلة، لضمان نظافة الكود وقابليته للتطوير المستقبلي.</p>
+        </div>
+    </header>
+
+    <div style="max-width: 1000px; margin: 0 auto 2rem auto;">
+        <input type="text" id="search-input" placeholder="ابحث عن مشروع أو تقنية (مثال: LocalStorage)..." 
+        style="width: 100%; padding: 1rem; border: var(--border-width) solid var(--border-color); border-radius: 8px; font-size: 1.1rem; box-shadow: 4px 4px 0px var(--border-color); outline: none; font-family: inherit;">
+    </div>
+
+    <main class="projects-grid">
+        <article class="project-card bg-yellow">
+            <div class="card-header">
+                <h2>🧮 الحاسبة المتطورة</h2>
+            </div>
+            <div class="card-body">
+                <p>تطبيق آلة حاسبة يدعم العمليات المعقدة، مبني باستخدام الجافاسكريبت الخام (Vanilla JS) بتنظيم Object-Oriented.</p>
+                <div class="tags">
+                    <span>JS Logic</span>
+                    <span>CSS Grid</span>
+                </div>
+            </div>
+            <a href="./calculator/index.html" class="card-btn">تشغيل الأداة &rarr;</a>
+        </article>
+
+        <article class="project-card bg-pink">
+            <div class="card-header">
+                <h2>💰 محول العملات</h2>
+            </div>
+            <div class="card-body">
+                <p>تطبيق لجلب أسعار الصرف الحية باستخدام FastForex API مع واجهة مستخدم سريعة الاستجابة.</p>
+                <div class="tags">
+                    <span>Fetch API</span>
+                    <span>JSON</span>
+                </div>
+            </div>
+            <a href="./currency/index.html" class="card-btn">تشغيل الأداة &rarr;</a>
+        </article>
+
+        <article class="project-card bg-blue">
+            <div class="card-header">
+                <h2>📝 مدير المهام</h2>
+            </div>
+            <div class="card-body">
+                <p>نظام متكامل لإدارة المهام مع ميزات الحفظ المحلي (LocalStorage) وتصفية البيانات المتقدمة.</p>
+                <div class="tags">
+                    <span>LocalStorage</span>
+                    <span>CRUD</span>
+                </div>
+            </div>
+            <a href="./todo/index.html" class="card-btn">تشغيل الأداة &rarr;</a>
+        </article>
+    </main>
+    <script src="main.js"></script>
+</body>
+</html>

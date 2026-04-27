@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LaernJavascript</title>
+</head>
+<body>
+    <script>
+        let members =[
+            {name: 'Labeeb', type: 'Annual', status: 'Active', price: 1000},
+            {name: 'Dalal', type: 'Annual', status: 'Active', price: 1500},
+            {name: 'Ahmed', type: 'Monthly', status: 'Expired', price: 500},
+            {name: 'Ali', type: 'Monthly', status: 'Expired', price: 500}
+        ];
+        function getActiveMembers(){
+            for(let a of members){
+                if(a.status === 'Active'){
+                    console.log(`المسخدم ${a.name}`);
+                }
+            }
+        }
+        getActiveMembers()
+                
+        function calculateRevenue(){
+            let total = 0;
+            for(let a of members){
+                total += a.price;
+            }
+            return total;
+
+        }
+        let sum = calculateRevenue();
+        console.log(`المجموع النهائي ${sum}`);
+
+        function applyDiscount(){
+            let newPrice = 0;
+            for(let a of members){
+                if(a.type === 'Annual'){
+                    newPrice = a.price - (a.price * 0.10);
+                    console.log(`العميل ${a.name} سعر اشتراكه بعد الخصم ${newPrice}`);
+                }
+            }
+        }
+        applyDiscount();
+
+        function checkExpired(){
+            for(let a of members){
+                if(a.status === 'Expired'){
+                    console.log(`${a.name} برجاء تجديد الاشتراك`);
+                }
+            }
+        }
+        checkExpired();
+
+
+        let departments = [
+    { name: "Sales", employees: ["Ali", "Sara"] },
+    { name: "IT", employees: ["Mohamed", "Labeeb", "Dalal"] },
+    { name: "HR", employees: ["Mona"] }
+];
+function emplo(){
+    for(let e of departments){
+        for (let i = 0; i < e.employees.length; i++){
+            console.log(`اسم الاقسم ${e.name} اسم الموظف ${e.employees[i]}`)
+        }
+    }
+}
+emplo();
+
+let arr =[1,2,3,4,5,6,7,8,9,10];
+function evenNum(){
+    let even = 0;
+    for(let i = 0; i < arr.length; i++){
+        if(arr[i] % 2 == 0){
+            even += arr[i];
+        }
+    }
+    console.log(` الارقام الزوجية ${even}`)
+
+    
+}
+evenNum();
+let products = [
+    { name: "Laptop", price: 15000, quantity: 5 },
+    { name: "Mouse", price: 500, quantity: 0 },
+    { name: "Keyboard", price: 800, quantity: 10 },
+    { name: "Monitor", price: 3000, quantity: 2 }
+];
+function totalVal(){
+    let total = 0;
+    for(let v of products){
+        total += v.price * v.quantity;
+    }return total;
+}
+let val = totalVal();
+console.log(val)
+
+function deficiencies(){
+    for(let v of products){
+        if(v.quantity <= 0){
+            console.log(`المنتج ${v.name} ناقص`);
+        }
+    }
+}
+deficiencies();
+
+let employees = [
+    { id: 1, name: "Ahmed", department: "IT", salary: 5000 },
+    { id: 2, name: "Labeeb", department: "Sales", salary: 4000 },
+    { id: 3, name: "Dalal", department: "IT", salary: 7000 },
+    { id: 4, name: "Sara", department: "HR", salary: 3000 }
+];
+function findEmployee(id){
+    for(let sh of employees){
+        if(sh.id === id){
+            console.log(`اسم الموظف ${sh.name}: قسم ${sh.department}`)
+            break;
+        }else{
+            console.log('الموظف غير موجود')
+        }
+    }
+}
+findEmployee(4)
+
+function highSalary(limit){
+    for(let sh of employees){
+        if(sh.salary >= limit){
+            console.log(sh.name)
+        }
+    }
+}
+highSalary(4500)
+
+let orders = [
+    { customer: "Labeeb", items: ["Laptop", "Mouse"], total: 15500 },
+    { customer: "Dalal", items: ["Monitor", "Keyboard", "Camera"], total: 4500 },
+    { customer: "Ahmed", items: ["Mouse"], total: 500 }
+];
+function countItems(){
+    for (let p of orders){
+        for(let i = 0; i < p.items.length; i++){
+            
+        }
+    } 
+}
+countItems();
+    </script>
+</body>
+</html>

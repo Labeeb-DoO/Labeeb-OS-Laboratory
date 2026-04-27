@@ -1,0 +1,130 @@
+/* إعدادات المتغيرات والألوان الأساسية */
+:root {
+    --bg-color: #f4f0ea; /* لون بيج فاتح مريح للعين ومميز */
+    --text-color: #1a1a1a;
+    --border-color: #000000;
+    --card-yellow: #ffde59;
+    --card-pink: #ff91e7;
+    --card-blue: #5ce1e6;
+    --border-width: 3px;
+    --shadow-solid: 6px 6px 0px var(--border-color); /* الظل الصلب بدون بلور */
+}
+
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: var(--bg-color);
+    color: var(--text-color);
+    line-height: 1.6;
+    padding: 2rem;
+}
+
+/* قسم الترحيب (Hero Section) */
+.hero {
+    max-width: 1000px;
+    margin: 0 auto 3rem auto;
+    padding: 2rem;
+    background-color: white;
+    border: var(--border-width) solid var(--border-color);
+    box-shadow: var(--shadow-solid);
+    border-radius: 8px;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 900;
+    margin-bottom: 0.5rem;
+}
+
+.hero h1 span {
+    animation: blink 1s step-end infinite;
+}
+
+.subtitle {
+    font-size: 1.2rem;
+    font-weight: bold;
+    color: #444;
+    margin-bottom: 1rem;
+    font-family: monospace; /* لمسة برمجية */
+}
+
+@keyframes blink {
+    50% { opacity: 0; }
+}
+
+/* شبكة المشاريع (Grid Layout) */
+.projects-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+    gap: 2rem;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+/* كروت المشاريع (Neo-Brutalist Cards) */
+.project-card {
+    border: var(--border-width) solid var(--border-color);
+    border-radius: 8px;
+    box-shadow: var(--shadow-solid);
+    display: flex;
+    flex-direction: column;
+    transition: transform 0.2s, box-shadow 0.2s;
+}
+
+.project-card:hover {
+    transform: translate(4px, 4px); /* الكارت يتحرك لتحت كأنه زرار انضغط */
+    box-shadow: 2px 2px 0px var(--border-color);
+}
+
+.bg-yellow { background-color: var(--card-yellow); }
+.bg-pink { background-color: var(--card-pink); }
+.bg-blue { background-color: var(--card-blue); }
+
+.card-header {
+    padding: 1.5rem;
+    border-bottom: var(--border-width) solid var(--border-color);
+    background-color: rgba(255, 255, 255, 0.4);
+}
+
+.card-body {
+    padding: 1.5rem;
+    flex-grow: 1;
+    background-color: white;
+}
+
+.tags {
+    display: flex;
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.tags span {
+    background-color: #eee;
+    border: 2px solid var(--border-color);
+    padding: 4px 8px;
+    font-size: 0.8rem;
+    font-family: monospace;
+    font-weight: bold;
+}
+
+.card-btn {
+    display: block;
+    text-align: center;
+    background-color: var(--border-color);
+    color: white;
+    text-decoration: none;
+    padding: 1rem;
+    font-weight: bold;
+    font-size: 1.1rem;
+    border-top: var(--border-width) solid var(--border-color);
+    transition: background-color 0.2s;
+}
+
+.card-btn:hover {
+    background-color: #333;
+}
